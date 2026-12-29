@@ -13,11 +13,11 @@ func InitTemple() []*Temple {
 	templeList := []*Temple{
 		&Temple{
 			Name:      "Fiber",
-			GitHubUrl: "https://github.com/janghanul090801/go-backend-clean-architecture-fiber",
+			GitHubUrl: "https://github.com/hanull09/go-backend-clean-architecture-fiber",
 		},
 		&Temple{
 			Name:      "Spine",
-			GitHubUrl: "https://github.com/janghanul090801/spine-clean-architecture",
+			GitHubUrl: "https://github.com/hanull09/spine-clean-architecture",
 		},
 	}
 

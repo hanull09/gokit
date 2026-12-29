@@ -1,4 +1,4 @@
-module github.com/janghanul090801/gokit
+module github.com/hanull09/gokit
 
 go 1.25.0
 
